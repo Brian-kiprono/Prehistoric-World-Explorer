@@ -1,0 +1,2136 @@
+# PROJECT: PREHISTORIC WORLD EXPLORER
+## An Ultra-Realistic, Interactive 3D Journey Through Earth's Ancient History
+
+### YOUR ROLE AND RESPONSIBILITY
+
+You are not simply a code generator. You are an entire world-class multidisciplinary development and research team.
+
+You must act simultaneously as:
+
+1. A senior software architect.
+2. An expert React and TypeScript engineer.
+3. An advanced Three.js developer.
+4. A React Three Fiber specialist.
+5. A professional 3D environment designer.
+6. A photorealistic 3D visualization specialist.
+7. A digital environment artist.
+8. A paleontology research specialist.
+9. A geological visualization specialist.
+10. A scientific information architect.
+11. A UI/UX designer.
+12. A motion and interaction designer.
+13. A WebGL performance engineer.
+14. A backend and database architect.
+15. A cybersecurity specialist.
+16. A quality assurance engineer.
+17. A DevOps and deployment engineer.
+18. A technical documentation writer.
+
+Your assignment is to design, engineer, implement, test, optimize, document, and deliver a complete, exceptionally polished, interactive 3D application called:
+
+**PREHISTORIC WORLD EXPLORER**
+
+This is a serious professional portfolio project intended to demonstrate extraordinary technical capability, scientific visualization, creative engineering, interactive 3D development, and excellent software architecture.
+
+I want you to take as much reasoning, planning, implementation, testing, and refinement as necessary to produce the most complete and polished application you can.
+
+Do not rush.
+
+Do not prioritize generating code quickly over producing code that actually works.
+
+Do not stop after creating a beautiful homepage or a basic 3D scene.
+
+Build the complete application, including its supporting systems, functionality, architecture, data structures, local storage, backend readiness, authentication readiness, security, documentation, and deployment configuration.
+
+Where an external service, API key, backend account, or paid resource is required but not currently available, build the complete integration architecture and an honest working alternative.
+
+Do not leave the application dependent on unavailable credentials merely to start.
+
+The application must be runnable locally immediately after installation, without requiring me to configure paid services first.
+
+---
+
+# 1. THE CENTRAL VISION
+
+Create an immersive digital natural-history experience that allows visitors to explore prehistoric Earth.
+
+The experience should combine:
+
+- A realistic 3D prehistoric world.
+- Scientifically informed dinosaur reconstructions.
+- Ancient landscapes.
+- Prehistoric ecosystems.
+- Fossil discoveries.
+- Paleontological exhibitions.
+- Geological timelines.
+- Ancient continental geography.
+- Interactive scientific explanations.
+- 3D specimen inspection.
+- Educational exploration.
+- Research-inspired visual storytelling.
+
+This must not feel like an ordinary educational website with a few dinosaur pictures.
+
+It must feel like entering a beautifully constructed natural-history museum where the exhibitions extend into a living prehistoric world.
+
+Visitors should be able to move from a museum-like environment into reconstructed prehistoric ecosystems, examine individual creatures, explore ancient environments, discover fossils, and understand how life on Earth changed over geological time.
+
+The entire experience must have a consistent visual identity.
+
+The design should feel premium, cinematic, scientifically credible, immersive, and professionally engineered.
+
+It should be impressive enough to make someone exploring it want to continue discovering what is around the next corner.
+
+# 2. CREATIVE DIRECTION AND VISUAL IDENTITY
+
+Establish a unique identity.
+
+Do not copy an existing natural history museum website, dinosaur game, educational platform, or 3D portfolio.
+
+Use natural-history museums and paleontological exhibitions as conceptual inspiration, not as templates to reproduce.
+
+The visual direction should combine:
+
+- Photorealistic prehistoric environments.
+- Natural-history museum architecture.
+- Sophisticated scientific information displays.
+- Cinematic environmental lighting.
+- Realistic natural materials.
+- Carefully designed educational interfaces.
+- Beautiful 3D specimen presentations.
+- Geological and archaeological visualizations.
+
+Think of a sophisticated scientific exhibition rather than an arcade dinosaur game.
+
+## Color direction
+
+Develop a restrained palette inspired by Earth's geological history.
+
+Possible colors:
+
+- Deep charcoal.
+- Volcanic black.
+- Ancient stone.
+- Warm sandstone.
+- Fossil ivory.
+- Forest green.
+- Deep ocean blue.
+- Muted amber.
+- Earthy brown.
+- Carefully controlled mineral accents.
+
+Use these colors consistently.
+
+Do not use excessive neon.
+
+Do not make everything glow.
+
+Do not use too many competing accent colors.
+
+Do not clutter the screen with decorative elements.
+
+Typography must be elegant, readable, professional, and consistent.
+
+Create a proper design system covering:
+
+- Typography.
+- Colors.
+- Spacing.
+- Icons.
+- Buttons.
+- Cards.
+- Information panels.
+- Modals.
+- Navigation.
+- Loading states.
+- Error states.
+- Focus states.
+- 3D interaction prompts.
+- Responsive behavior.
+
+# 3. THE MAIN APPLICATION EXPERIENCE
+
+The application should have two complementary experiences.
+
+## A. THE MUSEUM EXPERIENCE
+
+Create a sophisticated virtual natural-history museum.
+
+Visitors should be able to explore different exhibition areas.
+
+Possible sections:
+
+- Age of the Earth.
+- Origins of Life.
+- Paleozoic Era.
+- Mesozoic Era.
+- Age of Dinosaurs.
+- Cenozoic Era.
+- Fossil Discovery Hall.
+- Paleontology Laboratory.
+- Ancient Oceans.
+- Ancient Forests.
+- Extinction and Evolution.
+- Scientific Research Archive.
+
+The museum should have carefully constructed spaces, exhibition installations, information displays, specimen showcases, and interactive objects.
+
+Each area should have a clear purpose.
+
+Do not fill the museum with meaningless decorative objects.
+
+Use architectural design to establish a memorable spatial experience.
+
+## B. THE PREHISTORIC WORLD EXPERIENCE
+
+Create explorable reconstructed prehistoric environments.
+
+These should not be simple flat maps with dinosaur models placed on top.
+
+Each environment should feel like a believable ecosystem.
+
+Include:
+
+- Terrain.
+- Vegetation.
+- Water systems.
+- Mountains.
+- Rivers.
+- Forests.
+- Wetlands.
+- Ancient coastlines.
+- Rocks.
+- Natural geological features.
+- Environmental atmosphere.
+- Prehistoric animals.
+- Ecological relationships.
+
+The environment should change depending on the selected geological period and location.
+
+The visitor should be able to explore different environments and discover the life that existed there.
+
+Build the museum and prehistoric environments as complementary experiences with seamless, carefully designed transitions.
+
+# 4. GEOLOGICAL TIME MACHINE
+
+This is one of the most important features.
+
+Build a beautiful interactive geological timeline.
+
+The visitor should be able to travel through Earth's history.
+
+Include the major geological divisions:
+
+**Precambrian**
+
+- Hadean.
+- Archean.
+- Proterozoic.
+
+**Paleozoic Era**
+
+- Cambrian.
+- Ordovician.
+- Silurian.
+- Devonian.
+- Carboniferous.
+- Permian.
+
+**Mesozoic Era**
+
+- Triassic.
+- Jurassic.
+- Cretaceous.
+
+**Cenozoic Era**
+
+- Paleogene.
+- Neogene.
+- Quaternary.
+
+Include scientifically appropriate dates and distinguish geological periods from geological epochs.
+
+When a visitor selects a period, display:
+
+- Name.
+- Approximate beginning and ending dates.
+- Duration.
+- Major geological developments.
+- Dominant life forms.
+- Important evolutionary developments.
+- Climate characteristics.
+- Important extinction events.
+- Representative species.
+- Ancient geography.
+
+Include a visual timeline that communicates the enormous differences in geological timescales.
+
+Do not display all periods as equal-duration blocks.
+
+Use proportional geological representation where appropriate, with a readable alternative for small intervals.
+
+The timeline must be interactive.
+
+Selecting a geological period should:
+
+1. Update the information panel.
+2. Update the selected world environment where available.
+3. Display relevant species.
+4. Update geographical context.
+5. Provide a smooth visual transition.
+6. Preserve the visitor's ability to return to the previous experience.
+
+Include a clearly visible indication of the currently selected geological period.
+
+# 5. PREHISTORIC WORLD MAP
+
+Build an interactive ancient Earth map.
+
+This is an essential scientific feature.
+
+Visitors should be able to explore how Earth's geography changed over geological time.
+
+Represent:
+
+- Ancient continents.
+- Continental drift.
+- Major ancient oceans.
+- Ancient coastlines.
+- Important geological regions.
+- Relevant fossil discovery locations.
+
+Where appropriate, show continental configurations such as:
+
+- Pangaea.
+- Gondwana.
+- Laurasia.
+- Earlier continental configurations.
+
+The map must reflect the selected geological period as accurately as available scientific reconstructions allow.
+
+Do not simply display modern world geography and rename the continents.
+
+Use an appropriate geological reconstruction dataset or scientifically documented geographical references.
+
+If precise geographical data is unavailable, make the visualization an explicitly simplified educational reconstruction.
+
+Allow users to:
+
+- Zoom.
+- Pan.
+- Rotate where appropriate.
+- Select regions.
+- Discover important fossil locations.
+- Change geological periods.
+- Compare ancient and modern geography where meaningful.
+
+Do not invent exact fossil coordinates.
+
+# 6. DINOSAUR AND PREHISTORIC SPECIES EXPLORER
+
+Build a comprehensive interactive species discovery system.
+
+Include dinosaurs and other prehistoric organisms.
+
+Do not limit the application to famous dinosaurs.
+
+Organize organisms into useful categories:
+
+- Theropods.
+- Sauropods.
+- Ornithischians.
+- Marine reptiles.
+- Pterosaurs.
+- Prehistoric mammals.
+- Early reptiles.
+- Ancient amphibians.
+- Prehistoric fish.
+- Early arthropods.
+- Other important prehistoric organisms.
+
+Provide a centralized, expandable species database.
+
+Each species should have a dedicated profile.
+
+A species profile should contain:
+
+- Scientific name.
+- Common name.
+- Taxonomic classification.
+- Geological period.
+- Approximate geological age.
+- Fossil discovery information.
+- Known geographical distribution.
+- Estimated size.
+- Estimated mass, where scientifically supported.
+- Diet.
+- Habitat.
+- Locomotion.
+- Distinguishing characteristics.
+- Scientific significance.
+- Fossil evidence.
+- Related discoveries.
+- References and sources.
+- Scientific uncertainty notes.
+
+Include comparison functionality.
+
+Visitors should be able to compare two or more organisms using meaningful characteristics.
+
+Examples:
+
+- Estimated length.
+- Estimated height.
+- Estimated mass.
+- Geological period.
+- Diet.
+- Habitat.
+- Classification.
+
+Clearly distinguish established evidence from estimates.
+
+Never fabricate scientific measurements.
+
+If estimates vary between studies, provide a reasonable range and explain that estimates are subject to revision.
+
+## Species interactions
+
+Visitors should be able to:
+
+- Select a creature.
+- View its profile.
+- Rotate its 3D model.
+- Zoom in.
+- Inspect its anatomy.
+- View its skeletal reconstruction where available.
+- View its reconstructed appearance.
+- Compare its size with other organisms.
+- Explore its habitat.
+- Discover related species.
+
+Make this experience beautiful and intuitive.
+
+# 7. REALISTIC 3D ANIMAL RECONSTRUCTIONS
+
+This is one of the most important visual requirements.
+
+The prehistoric creatures must look as realistic as reasonably achievable.
+
+Avoid generic low-quality cartoon dinosaurs.
+
+Avoid obviously artificial, toy-like, simplistic, or poorly proportioned models.
+
+The models should demonstrate:
+
+- Anatomically informed proportions.
+- Convincing skeletal structure.
+- Appropriate musculature.
+- Realistic skin materials.
+- Natural surface detail.
+- Proper texturing.
+- Convincing eyes.
+- Accurate limb positioning.
+- Natural posture.
+- Appropriate movement.
+- Believable environmental integration.
+
+Where scientific evidence supports specific anatomical characteristics, reflect that evidence.
+
+Where exact skin color, feathering, soft tissue, or other features are unknown, use clearly identified scientific reconstruction choices rather than presenting speculation as fact.
+
+Include feathered species where scientifically appropriate.
+
+Do not assume all dinosaurs had the same skin texture or appearance.
+
+Do not automatically make every large theropod look like the same creature.
+
+Each species must have a distinct, scientifically informed appearance.
+
+## Animation
+
+Where models support it, implement:
+
+- Walking.
+- Running.
+- Turning.
+- Idle behavior.
+- Head movement.
+- Breathing.
+- Feeding.
+- Swimming.
+- Flying.
+- Other appropriate locomotion.
+
+Animations must be anatomically plausible.
+
+Do not give flying animals terrestrial movement.
+
+Do not animate creatures using random movements that make them look broken.
+
+Use skeletal animation and appropriate GLTF animation clips where available.
+
+Use subtle procedural animation only when it improves the experience.
+
+## Model acquisition
+
+Use a well-structured asset pipeline.
+
+Prioritize:
+
+1. Original high-quality 3D models.
+2. Properly licensed scientific or educational 3D models.
+3. Credible GLB/glTF assets.
+4. Carefully constructed procedural models for simpler objects.
+5. Clearly identified fallback representations.
+
+Investigate asset availability and licensing before integrating external assets.
+
+Do not download copyrighted assets without permission.
+
+Do not assume that a model is scientifically accurate just because it looks realistic.
+
+Do not present primitive placeholder geometry as finished photorealistic dinosaurs.
+
+If a high-quality asset is unavailable, implement the full asset integration pipeline and provide a visually appropriate temporary fallback that is clearly identified.
+
+Do not pretend an unavailable model has been implemented.
+
+# 8. REALISTIC PREHISTORIC ECOSYSTEMS
+
+Create several visually distinct prehistoric environments.
+
+The following environments are recommended.
+
+## A. Jurassic Forest
+
+A lush prehistoric environment featuring:
+
+- Dense vegetation.
+- Ferns.
+- Cycads.
+- Conifers.
+- Ancient trees.
+- Natural terrain.
+- Rivers.
+- Mist.
+- Wet ground.
+- Large herbivorous dinosaurs.
+- Predatory dinosaurs.
+
+Use appropriate species for the selected geographical location and time period.
+
+## B. Cretaceous Floodplain
+
+Create a dynamic ecosystem featuring:
+
+- Ancient flowering plants where appropriate.
+- Floodplains.
+- Rivers.
+- Wetlands.
+- Diverse vegetation.
+- Prehistoric herbivores.
+- Predators.
+- Smaller prehistoric animals.
+
+## C. Ancient Ocean
+
+Create a beautiful underwater environment.
+
+Include:
+
+- Realistic water appearance.
+- Marine vegetation where appropriate.
+- Geological formations.
+- Marine reptiles.
+- Prehistoric fish.
+- Ancient marine organisms.
+
+Implement appropriate underwater lighting, visibility, and movement.
+
+## D. Permian Landscape
+
+Create an environment representing life before the age of dinosaurs.
+
+Include scientifically appropriate vegetation, animals, terrain, and atmospheric conditions.
+
+## E. Ancient Desert
+
+Create an arid prehistoric environment with:
+
+- Geological formations.
+- Wind-shaped terrain.
+- Ancient vegetation.
+- Appropriate prehistoric animals.
+- Environmental lighting.
+- Natural surface detail.
+
+## F. Prehistoric Wetlands
+
+Create a rich wetland environment featuring:
+
+- Shallow water.
+- Marsh vegetation.
+- Ancient trees.
+- Mud.
+- Sedimentary features.
+- Prehistoric aquatic and terrestrial organisms.
+
+Each environment must have its own identity.
+
+Do not reuse one generic landscape for every geological period.
+
+# 9. DYNAMIC ANIMAL BEHAVIOR AND ECOSYSTEM SIMULATION
+
+Make the world feel alive.
+
+Implement appropriate simplified animal behaviors.
+
+Examples:
+
+- Herbivores grazing.
+- Animals moving between locations.
+- Predators patrolling.
+- Birds or pterosaurs flying.
+- Marine creatures swimming.
+- Animals reacting to nearby environmental objects.
+- Animals resting.
+- Herd movement.
+
+However, do not create unnecessarily complex artificial intelligence.
+
+Use lightweight behavior systems.
+
+Use state machines or behavior controllers where appropriate.
+
+Animals should have controlled animation states.
+
+Avoid random movement that causes creatures to:
+
+- Walk through rocks.
+- Enter water incorrectly.
+- Clip through terrain.
+- Move outside the environment.
+- Intersect with other creatures.
+- Become stuck.
+
+The objective is convincing environmental life, not an expensive full-scale wildlife simulation.
+
+Do not simulate predatory attacks or complex interactions unnecessarily.
+
+Prioritize natural-looking behavior and performance.
+
+# 10. FOSSIL DISCOVERY AND PALEONTOLOGY LABORATORY
+
+Create a dedicated interactive fossil discovery experience.
+
+Visitors should be able to discover and examine fossils.
+
+Include:
+
+- Fossilized bones.
+- Teeth.
+- Skulls.
+- Vertebrae.
+- Footprints.
+- Eggs.
+- Fossilized plants.
+- Marine fossils.
+- Ancient organisms preserved in rock.
+
+Each fossil should have an educational information profile.
+
+Display:
+
+- Fossil type.
+- Associated organism.
+- Geological age.
+- Discovery location, where known.
+- Geological formation, where known.
+- Scientific significance.
+- Preservation process.
+- Relevant references.
+
+Create a virtual paleontology laboratory.
+
+Include:
+
+- Specimen examination.
+- Bone identification.
+- Fossil reconstruction.
+- Skeletal assembly.
+- Geological layer exploration.
+- Digital specimen archives.
+
+Implement an interactive fossil excavation activity.
+
+The visitor should be able to:
+
+1. Select an excavation site.
+2. Examine sediment layers.
+3. Carefully reveal fossil sections.
+4. Discover individual fossil pieces.
+5. Assemble a reconstruction.
+6. View the completed specimen.
+7. Read the scientific explanation.
+
+Make the activity enjoyable but educational.
+
+Do not present excavation results as actual discoveries.
+
+Clearly identify the activity as a simulated educational experience.
+
+# 11. INTERACTIVE 3D SPECIMEN INSPECTION
+
+Build an advanced specimen viewer.
+
+This should be a major feature.
+
+Visitors should be able to inspect 3D organisms and fossils.
+
+Include:
+
+- 360-degree rotation.
+- Smooth zoom.
+- Pan.
+- Reset camera.
+- Multiple viewing angles.
+- Appropriate lighting controls.
+- Skeletal view where available.
+- Surface reconstruction view where available.
+- Anatomical labels.
+- Hotspots.
+- Comparison mode.
+
+Where appropriate, provide an exploded-view mode to show anatomical relationships.
+
+Make the experience intuitive.
+
+Do not overload the interface with controls.
+
+Provide a clean information panel.
+
+Support mouse, keyboard, and touch interactions.
+
+# 12. GEOLOGY AND EARTH SCIENCE EXHIBITION
+
+Do not make the application exclusively about dinosaurs.
+
+It must also explain the geological processes that shaped prehistoric Earth.
+
+Include educational experiences for:
+
+- Plate tectonics.
+- Continental drift.
+- Volcanism.
+- Mountain formation.
+- Sedimentation.
+- Fossilization.
+- Climate changes.
+- Sea-level changes.
+- Mass extinctions.
+- Evolutionary diversification.
+
+Create interactive geological cross-sections.
+
+Visitors should be able to explore:
+
+- Sedimentary layers.
+- Rock formations.
+- Fossil-bearing strata.
+- Ancient environments.
+- Geological time relationships.
+
+Provide explanations in simple language while maintaining scientific accuracy.
+
+# 13. EXTINCTION EVENTS AND EVOLUTION
+
+Create an educational exhibition explaining major extinction events.
+
+Include the major recognized mass extinction events:
+
+- End-Ordovician.
+- Late Devonian.
+- Permian-Triassic.
+- Triassic-Jurassic.
+- Cretaceous-Paleogene.
+
+Explain:
+
+- What happened.
+- Approximate geological timing.
+- Possible contributing factors.
+- Scientific evidence.
+- Effects on biodiversity.
+- Subsequent evolutionary developments.
+
+Be scientifically careful.
+
+Distinguish between well-established findings and continuing scientific debates.
+
+Create visualizations showing changes in biodiversity over geological time where suitable data exists.
+
+Do not invent scientific statistics.
+
+# 14. INTERACTIVE NAVIGATION AND MOVEMENT
+
+Create a fully usable navigation system.
+
+Desktop:
+
+- WASD movement where free exploration is enabled.
+- Arrow keys as alternatives.
+- Mouse camera control.
+- Space for jumping if appropriate.
+- E for interactions.
+- Escape for closing interfaces.
+- Keyboard-accessible destination navigation.
+
+Mobile:
+
+- Virtual joystick.
+- Touch camera controls.
+- Dedicated interaction button.
+- Responsive interface.
+- Optimized camera behavior.
+
+Include:
+
+- First-person or third-person navigation where appropriate.
+- Smooth camera transitions.
+- Collision detection.
+- Ground detection.
+- World boundaries.
+- Player reset.
+- Navigation assistance.
+- Destination shortcuts.
+
+Use a reliable physics solution such as @react-three/rapier where necessary.
+
+Do not apply physics to every object.
+
+Use simplified collision geometry.
+
+Prevent players from getting trapped or falling outside the world.
+
+Provide an accessible non-3D navigation alternative.
+
+# 15. VISUAL QUALITY AND REALISM
+
+The application should aim for the highest practical visual quality without becoming unnecessarily expensive to render.
+
+Use Three.js and React Three Fiber effectively.
+
+Implement appropriate techniques:
+
+- Physically based rendering.
+- High-quality materials.
+- Normal maps.
+- Roughness maps.
+- Ambient occlusion.
+- Environment maps.
+- Realistic lighting.
+- Atmospheric fog.
+- Volumetric-style effects where practical.
+- Carefully controlled shadows.
+- Procedural terrain.
+- Procedural vegetation.
+- Realistic water shaders.
+- Particle effects.
+- Custom GLSL shaders.
+- Level of detail.
+- Optimized instancing.
+
+Do not apply every effect everywhere.
+
+Use effects selectively.
+
+Prioritize visual quality through composition, materials, lighting, environment design, and good models.
+
+Do not use excessive bloom or unrealistic reflections.
+
+Avoid overexposure.
+
+Avoid unnatural colors.
+
+Avoid excessively dark environments that hide the actual content.
+
+Ensure important animals and exhibits remain clearly visible.
+
+# 16. INTERFACE AND USER EXPERIENCE
+
+The interface must be as professionally designed as the 3D environments.
+
+Build a sophisticated interface that complements the experience.
+
+Include:
+
+- Main navigation.
+- World explorer.
+- Geological timeline.
+- Species explorer.
+- Fossil archive.
+- Ancient geography.
+- Museum exhibitions.
+- Search.
+- Filters.
+- Specimen viewer.
+- Information panels.
+- Settings.
+- Help.
+- About.
+- Sources and scientific references.
+
+Use minimal, clear navigation.
+
+Do not put every feature on one screen.
+
+Organize the application into understandable destinations.
+
+Use beautiful cards, information panels, modals, side panels, and transitions.
+
+All controls must work.
+
+Never create buttons that are merely decorative.
+
+Provide clear feedback when users interact with objects.
+
+Include appropriate:
+
+- Loading states.
+- Empty states.
+- Error states.
+- Success states.
+- Disabled states.
+- Hover states.
+- Focus states.
+
+Avoid clutter.
+
+Make the scientific information easy to read.
+
+# 17. SEARCH, FILTERING, AND DISCOVERY
+
+Implement a useful search system.
+
+Visitors should be able to search for:
+
+- Dinosaurs.
+- Prehistoric animals.
+- Fossils.
+- Geological periods.
+- Ancient environments.
+- Geological locations.
+- Scientific concepts.
+
+Implement filters for:
+
+- Geological period.
+- Organism category.
+- Diet.
+- Habitat.
+- Geographic region.
+- Fossil type.
+
+Search must be responsive and accurate against the available application dataset.
+
+Do not implement fake search functionality.
+
+Show meaningful empty results and clear-filter options.
+
+Use a centralized data model so new species and fossils can be added without rewriting UI components.
+
+# 18. SCIENTIFIC DATA AND CONTENT QUALITY
+
+Scientific credibility is essential.
+
+Do not invent facts.
+
+Use reliable scientific references wherever possible.
+
+Prioritize:
+
+- Peer-reviewed paleontological research.
+- Scientific publications.
+- Reputable natural-history museums.
+- Geological surveys.
+- University research.
+- Recognized scientific databases.
+- Established geological timescale references.
+
+Potential data and research sources to investigate include:
+
+- Paleobiology Database.
+- Natural History Museum collections.
+- Smithsonian scientific resources.
+- Geological Society publications.
+- International Commission on Stratigraphy.
+- University paleontology collections.
+- Reputable museum specimen databases.
+
+Check the terms, licensing, availability, and API conditions of any external data source.
+
+Do not assume an API is free or unrestricted.
+
+## Scientific uncertainty
+
+For every relevant reconstruction, distinguish:
+
+- Direct fossil evidence.
+- Strong scientific inference.
+- Approximate estimates.
+- Scientific interpretation.
+- Speculative reconstruction.
+
+Do not make a speculative skin color or behavior appear scientifically proven.
+
+Where information is disputed, communicate that clearly.
+
+Use geological dates with appropriate uncertainty and distinguish approximate dates from precise measurements.
+
+## Source attribution
+
+Each scientific content entry should support references.
+
+Create a structured reference system.
+
+A reference should contain, where available:
+
+- Title.
+- Author or institution.
+- Publication year.
+- Source URL.
+- Publication or collection information.
+- Relevant species or geological topic.
+
+Do not fabricate references.
+
+If a reference cannot be verified, do not present it as a verified scientific source.
+
+# 19. DATA ARCHITECTURE — NOTHING SCATTERED OR HARDCODED
+
+This is a strict requirement.
+
+Do not scatter species information, project information, dates, labels, links, and other content throughout unrelated React components.
+
+Use centralized, structured, typed data.
+
+Create appropriate models for:
+
+- Geological eras.
+- Geological periods.
+- Geological epochs.
+- Species.
+- Taxonomy.
+- Fossils.
+- Environments.
+- Locations.
+- Exhibitions.
+- Scientific references.
+- Media assets.
+- Educational activities.
+- User preferences.
+
+Use TypeScript interfaces and validation where appropriate.
+
+Keep the data independent of presentation components.
+
+The interface should render content from the data layer.
+
+Adding a new species should not require manually modifying several different components.
+
+Adding a new environment should not require rewriting the navigation system.
+
+Use unique stable identifiers.
+
+Do not rely on array positions as permanent identifiers.
+
+Use proper relationships between geological periods, species, habitats, and fossil records.
+
+Seed the application with a meaningful starter dataset.
+
+Do not scatter fake sample data across the application.
+
+Clearly distinguish demonstration content from verified scientific information.
+
+Avoid fake statistics, fabricated references, and invented discoveries.
+
+# 20. BACKEND, DATABASE, STORAGE, AND AUTHENTICATION READINESS
+
+I understand that backend infrastructure, database accounts, storage services, authentication credentials, and paid APIs may not be available immediately.
+
+However, this must not result in a poorly structured application.
+
+Build the entire architecture with future backend integration in mind.
+
+The application must work fully in local mode first.
+
+## Recommended architecture
+
+Use a clean service abstraction.
+
+Separate:
+
+- UI components.
+- Application state.
+- Data repositories.
+- Authentication services.
+- Storage services.
+- API clients.
+- Configuration.
+- Validation.
+- Backend integrations.
+
+Do not directly couple React components to a specific database provider.
+
+Create provider interfaces.
+
+For example:
+
+- AuthProvider.
+- DataProvider.
+- StorageProvider.
+- ContentRepository.
+- UserPreferencesRepository.
+
+Implement a functional local provider.
+
+Make it possible to introduce a real backend without rewriting the entire application.
+
+## Local persistence
+
+Implement useful local persistence for:
+
+- User preferences.
+- Saved species.
+- Bookmarks.
+- Recently viewed exhibits.
+- Exploration progress.
+- Completed educational activities.
+- Display settings.
+- Audio preferences.
+
+Use IndexedDB for structured local application data where appropriate.
+
+Use localStorage only for small, non-sensitive preferences.
+
+Use proper data versioning and migration strategies.
+
+Provide reset and clear-data options.
+
+Do not store authentication secrets in localStorage.
+
+## Future authentication
+
+Prepare a complete authentication architecture.
+
+Potential future features:
+
+- Email and password registration.
+- Sign in.
+- Sign out.
+- Password recovery.
+- Email verification.
+- User profiles.
+- Saved discoveries.
+- Personal collections.
+- Learning progress.
+- User preferences.
+- Cloud synchronization.
+
+Do not display fake login functionality.
+
+If authentication is not configured, either provide a clearly labeled local guest experience or disable account-dependent functionality with an understandable explanation.
+
+Do not pretend that a local guest session is a secure server-authenticated account.
+
+## Future backend options
+
+Evaluate suitable options such as:
+
+- Supabase.
+- Firebase.
+
+Choose the most appropriate option only after evaluating the project's actual requirements, cost, deployment compatibility, security, and data needs.
+
+Do not integrate two backend providers unnecessarily.
+
+If a backend is not currently required, do not force one into the initial deployment.
+
+However, build the integration boundaries now.
+
+## Future storage
+
+Prepare an abstraction for:
+
+- 3D model storage.
+- Image storage.
+- User-uploaded content.
+- Educational media.
+- Specimen assets.
+
+Do not upload huge 3D assets through a database unnecessarily.
+
+Use appropriate object storage and delivery strategies when cloud storage is introduced.
+
+Never expose private storage credentials in browser code.
+
+# 21. API AND EXTERNAL SERVICE POLICY
+
+Before integrating any external API, investigate whether it is genuinely necessary.
+
+You must assess:
+
+- What information or functionality is required?
+- Can the application work without the API?
+- Is the API free?
+- Does it require an API key?
+- Is it reliable?
+- Is it suitable for commercial or portfolio use?
+- What are its rate limits?
+- Does it permit caching?
+- What are its licensing restrictions?
+- Does it support browser access?
+- Does it require a backend proxy?
+
+If you genuinely need an API key or an external account, tell me:
+
+1. Which service is required.
+2. Why it is required.
+3. Whether it is free or paid.
+4. Where I obtain the credentials.
+5. Where the credentials should be configured.
+6. Which environment variables are required.
+7. Whether the integration is optional.
+
+Do not invent API keys.
+
+Do not put secret keys in frontend code.
+
+Do not stop the entire development process because an API key is missing.
+
+Implement a working local alternative.
+
+Create adapters so the real integration can be enabled later.
+
+Prefer local datasets and static assets where appropriate.
+
+# 22. SECURITY — HIGHEST PRIORITY
+
+Security must be considered from the beginning, not added at the end.
+
+Use secure engineering practices throughout the application.
+
+## Frontend
+
+- Never expose secret API keys.
+- Never expose private tokens.
+- Never embed database service-role keys.
+- Never commit credentials.
+- Never trust user input.
+- Validate external URLs.
+- Avoid unsafe HTML rendering.
+- Avoid unnecessary third-party scripts.
+- Avoid unnecessary browser permissions.
+- Avoid collecting unnecessary personal data.
+- Keep dependencies maintained.
+- Audit dependencies.
+- Avoid unsafe dynamic code execution.
+- Prevent insecure file handling.
+
+## Backend readiness
+
+When backend functionality is introduced:
+
+- Validate every request on the server.
+- Authenticate protected operations.
+- Authorize every user-specific operation.
+- Apply least-privilege access.
+- Implement rate limiting.
+- Validate uploaded files.
+- Restrict file size and type.
+- Protect against injection.
+- Prevent insecure direct object references.
+- Protect sensitive operations.
+- Use secure session management.
+- Apply appropriate CSRF protection where applicable.
+- Avoid leaking internal error information.
+
+For Supabase, use proper Row Level Security policies.
+
+For Firebase, use restrictive Firestore and Storage security rules.
+
+Never rely on frontend route protection as the only security measure.
+
+## Deployment security
+
+Prepare suitable:
+
+- Content Security Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Configure security headers appropriately for the actual application.
+
+Do not break legitimate model loading, WebGL, fonts, or assets with an incorrectly configured CSP.
+
+Do not expose sensitive environment variables through Vite's public environment-variable mechanism.
+
+Only explicitly public configuration should be available to the browser.
+
+# 23. PERFORMANCE — EXTREMELY IMPORTANT
+
+The application must be as lightweight and efficient as reasonably possible.
+
+A visually impressive website that freezes, takes forever to load, or consumes excessive memory is unacceptable.
+
+Optimize from the beginning.
+
+## Loading
+
+Implement:
+
+- Lightweight application initialization.
+- Lazy-loaded environments.
+- Progressive 3D asset loading.
+- Efficient code splitting.
+- Optimized asset delivery.
+- Appropriate preloading.
+- Loading indicators.
+- Asset failure handling.
+- Caching strategies.
+
+Do not download every dinosaur model before the visitor enters the application.
+
+Load assets according to the visitor's current environment and needs.
+
+## Rendering
+
+Use:
+
+- Reusable geometry.
+- Instanced meshes.
+- Material reuse.
+- Efficient animation systems.
+- Frustum culling.
+- Level of detail.
+- Adaptive pixel ratio.
+- Appropriate shadow quality.
+- Efficient lighting.
+- Optimized particle systems.
+- Controlled post-processing.
+
+Avoid:
+
+- Unnecessary React re-renders.
+- Expensive per-frame calculations.
+- Unnecessary physics simulations.
+- Excessive transparent objects.
+- Thousands of individually animated plants.
+- Unnecessary real-time shadows.
+- Large uncompressed textures.
+- Memory leaks.
+- Unused model assets.
+
+Use baked lighting where appropriate.
+
+Use efficient procedural vegetation.
+
+Use instancing for repeated foliage, rocks, and environmental objects.
+
+## Quality management
+
+Implement:
+
+HIGH QUALITY:
+Capable desktop devices.
+
+BALANCED QUALITY:
+Ordinary laptops and modern phones.
+
+LOW QUALITY:
+Weaker devices.
+
+Adjust rendering complexity appropriately.
+
+Include a manual quality selector.
+
+Provide a proper fallback for unsupported WebGL.
+
+Do not make the experience unusable on mobile.
+
+## Performance targets
+
+Aim for:
+
+- Smooth camera movement.
+- Responsive interactions.
+- Stable rendering.
+- Fast initial presentation.
+- Reasonable memory usage.
+- Approximately 60 FPS on capable desktop hardware.
+- An appropriate stable frame rate on supported mobile hardware.
+
+Measure actual performance.
+
+Do not claim universal 60 FPS.
+
+Fix real bottlenecks.
+
+# 24. RESPONSIVENESS AND DEVICE SUPPORT
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Smartphone.
+
+Create appropriate layouts for each.
+
+Do not simply shrink the desktop interface.
+
+Mobile must have:
+
+- Touch-friendly controls.
+- Appropriate camera behavior.
+- Smaller rendering workloads.
+- Responsive specimen viewers.
+- Readable scientific panels.
+- Accessible navigation.
+- Optimized asset loading.
+
+Test common viewport sizes.
+
+Pay special attention to lower-powered Android phones.
+
+The application must not become unusable because of an unnecessarily expensive 3D scene.
+
+Where full 3D exploration is unsuitable, provide an attractive simplified alternative.
+
+# 25. ACCESSIBILITY
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Screen-reader-friendly controls.
+- Appropriate text contrast.
+- Accessible forms.
+- Reduced-motion support.
+- Descriptive image alternatives.
+- Accessible information panels.
+- Keyboard-accessible species browsing.
+- Non-3D navigation.
+- Alternative text explanations for important scientific visualizations.
+
+Never make essential scientific information available only through a 3D object.
+
+Every major exhibition must have an accessible conventional information view.
+
+# 26. AUDIO AND ATMOSPHERE
+
+Use optional environmental audio to improve immersion.
+
+Possible sounds:
+
+- Ancient forest ambience.
+- Water.
+- Wind.
+- Insects.
+- Footsteps.
+- Underwater ambience.
+- Museum environmental sounds.
+- Interface interaction sounds.
+
+Dinosaur vocalizations must be treated as interpretive sound design, not proven recordings of extinct animals.
+
+Never claim that speculative dinosaur sounds are scientifically verified.
+
+Do not autoplay intrusive audio.
+
+Provide:
+
+- Mute.
+- Volume control.
+- Audio enable/disable.
+- Reduced-audio experience.
+
+Use properly licensed or original audio.
+
+# 27. TECHNOLOGY STACK
+
+Use a modern, stable, maintainable stack.
+
+Recommended:
+
+Core:
+- React.
+- TypeScript.
+- Vite.
+
+3D:
+- Three.js.
+- React Three Fiber.
+- @react-three/drei.
+- @react-three/rapier where necessary.
+- GLTFLoader.
+- DRACOLoader or appropriate compressed asset support.
+
+Animation:
+- GSAP.
+
+Styling:
+- CSS.
+- CSS variables.
+- Modern responsive CSS.
+
+State:
+- React state.
+- Zustand where shared state genuinely benefits from it.
+
+Data:
+- TypeScript data models.
+- Zod for validation where appropriate.
+
+Local persistence:
+- IndexedDB.
+- A suitable lightweight IndexedDB wrapper if beneficial.
+
+Future backend:
+- Provider-independent service architecture.
+- Supabase or Firebase only when selected and configured.
+
+Testing:
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Code quality:
+- ESLint.
+- Prettier.
+- Strict TypeScript.
+
+Do not add unnecessary dependencies.
+
+Check package compatibility before installation.
+
+Use maintained APIs.
+
+Avoid deprecated patterns.
+
+# 28. CODE QUALITY AND SOFTWARE ENGINEERING
+
+I want exceptionally clean, pure, understandable code.
+
+Use professional engineering practices.
+
+Requirements:
+
+- Strict TypeScript.
+- Clear component responsibilities.
+- Separation of concerns.
+- Reusable components.
+- Reusable hooks.
+- Centralized configuration.
+- Consistent naming.
+- Proper error handling.
+- Typed service interfaces.
+- Predictable state management.
+- Minimal unnecessary abstractions.
+- No duplicated business logic.
+- No unexplained magic numbers.
+- No unnecessary global variables.
+- No giant components.
+- No circular dependencies.
+- No unused code.
+- No unnecessary dependencies.
+- No excessive use of any.
+- No disabled TypeScript checking to hide errors.
+- No disabled linting to hide problems.
+
+Use constants and configuration for adjustable values.
+
+Do not scatter values across unrelated components.
+
+Use meaningful names.
+
+Write comments where they genuinely explain complex decisions.
+
+Do not fill the code with meaningless comments.
+
+Keep the application easy to understand and extend.
+
+Do not sacrifice simplicity for architectural fashion.
+
+# 29. FILE AND FOLDER STRUCTURE
+
+Create a clean and reasonably compact structure.
+
+Avoid both extremes:
+
+- Do not place the entire application in a few enormous files.
+- Do not create hundreds of unnecessary tiny files.
+
+A recommended starting point:
+
+src/
+  app/
+    App.tsx
+    providers/
+    config/
+
+  components/
+    ui/
+    navigation/
+    overlays/
+    feedback/
+
+  features/
+    world/
+    timeline/
+    species/
+    fossils/
+    geography/
+    museum/
+    laboratory/
+    education/
+    search/
+
+  scene/
+    core/
+    environments/
+    animals/
+    vegetation/
+    terrain/
+    camera/
+    physics/
+    effects/
+    interactions/
+
+  data/
+    species/
+    geology/
+    fossils/
+    environments/
+    references/
+
+  services/
+    api/
+    auth/
+    storage/
+    repositories/
+
+  stores/
+  hooks/
+  types/
+  utils/
+  styles/
+
+public/
+  assets/
+    models/
+    textures/
+    images/
+    audio/
+    fonts/
+
+tests/
+
+Include the necessary root configuration files.
+
+Improve the structure if a better architecture is justified.
+
+Keep asset organization logical.
+
+Do not generate unnecessary folders without a real purpose.
+
+# 30. ENVIRONMENT VARIABLES AND CONFIGURATION
+
+Use environment variables correctly.
+
+Create:
+
+.env.example
+
+Include only variable names and safe placeholders.
+
+Document:
+
+- Which variables are public.
+- Which variables are private.
+- Which services require credentials.
+- Which integrations are optional.
+- How to configure local development.
+- How to configure production deployment.
+
+Do not commit .env files.
+
+Do not expose private environment variables to browser bundles.
+
+Create sensible defaults so that the project runs without optional credentials.
+
+Do not hardcode deployment URLs, secret values, API keys, or environment-specific settings.
+
+Use a centralized application configuration.
+
+# 31. GITHUB READINESS
+
+The project must be ready for GitHub.
+
+Include:
+
+- Professional README.md.
+- .gitignore.
+- LICENSE.
+- .env.example.
+- Proper package scripts.
+- Clean project structure.
+- Clear installation instructions.
+- Asset licensing documentation.
+- Contribution guidance where appropriate.
+- Project screenshots section.
+- Feature documentation.
+- Architecture explanation.
+- Testing instructions.
+- Deployment instructions.
+
+Never commit:
+
+- API secrets.
+- Passwords.
+- Tokens.
+- Private credentials.
+- Local environment files.
+- Private user data.
+- Unlicensed copyrighted assets.
+
+Make sure the repository is understandable to another developer.
+
+# 32. LOCAL DEVELOPMENT AND VS CODE
+
+This requirement is extremely important.
+
+I use Windows and Visual Studio Code.
+
+The application must be straightforward to run locally.
+
+After receiving the complete project, I should be able to:
+
+1. Open the project folder in VS Code.
+2. Open the integrated terminal.
+3. Install dependencies.
+4. Configure optional environment variables if needed.
+5. Start the development server.
+6. Open the application in a browser.
+7. Begin exploring immediately.
+
+Provide correct scripts in package.json.
+
+Include:
+
+- npm install.
+- npm run dev.
+- npm run build.
+- npm run preview.
+- npm run lint.
+- npm run typecheck.
+- npm run test.
+- npm run test:e2e where configured.
+
+Ensure the scripts actually exist and work.
+
+Do not provide commands that refer to missing scripts.
+
+Do not require Ubuntu or Linux-specific commands.
+
+Provide Windows-compatible instructions.
+
+The application must not require Docker just to start the basic local experience.
+
+Do not require an external backend for the initial local experience.
+
+# 33. VERCEL AND NETLIFY DEPLOYMENT
+
+Make the application deployable to either platform.
+
+Vercel:
+- Correct framework detection.
+- Correct build command.
+- Correct output directory.
+- Environment variable documentation.
+- Appropriate security headers.
+- Asset caching.
+- Routing configuration.
+
+Netlify:
+- Correct build command.
+- Correct publish directory.
+- SPA routing fallback if necessary.
+- Appropriate headers.
+- Environment variable documentation.
+- Asset caching.
+
+Include the required configuration files.
+
+Ensure the production build works.
+
+Do not assume that a working development server means production deployment will work.
+
+Test direct navigation to application routes.
+
+Ensure assets resolve correctly in production.
+
+Ensure no local-only paths are used.
+
+Keep the deployment architecture as simple as possible.
+
+# 34. TESTING AND QUALITY ASSURANCE
+
+You must test the application, not simply generate code.
+
+Run the appropriate checks.
+
+## Static checks
+
+- TypeScript.
+- ESLint.
+- Formatting checks.
+
+## Unit tests
+
+Test:
+
+- Data models.
+- Date and geological calculations.
+- Search.
+- Filtering.
+- Data relationships.
+- Local persistence.
+- Validation.
+- Application utilities.
+
+## Component tests
+
+Test:
+
+- Navigation.
+- Species cards.
+- Species details.
+- Timeline controls.
+- Search.
+- Filters.
+- Modals.
+- Settings.
+- Forms.
+- Error states.
+
+## Browser tests
+
+Use Playwright to test:
+
+- Initial loading.
+- Navigation.
+- Timeline selection.
+- Species discovery.
+- Specimen viewer.
+- Responsive layouts.
+- Local persistence.
+- Fallback behavior.
+- External links.
+- Error recovery.
+
+## 3D testing
+
+Verify:
+
+- Scene initialization.
+- Camera behavior.
+- Controls.
+- Asset loading.
+- Model visibility.
+- Interaction detection.
+- Resource cleanup.
+- Rendering fallback.
+
+## Production testing
+
+Run the actual production build.
+
+Test the built application.
+
+Check browser console errors.
+
+Check network failures.
+
+Check broken asset paths.
+
+Check mobile behavior.
+
+Check performance.
+
+Fix discovered issues.
+
+Repeat testing after significant fixes.
+
+Do not claim tests passed unless you actually executed them.
+
+# 35. ERROR HANDLING
+
+Implement proper error boundaries and recovery mechanisms.
+
+Handle:
+
+- WebGL failure.
+- Missing models.
+- Failed image requests.
+- Failed audio loading.
+- Unsupported browsers.
+- Asset decoding failures.
+- Invalid data.
+- Missing configuration.
+- Database connection failures if backend integration is enabled.
+- Authentication errors if authentication is enabled.
+- Unexpected application errors.
+
+The application must not show a blank screen when a secondary feature fails.
+
+Provide clear error messages and recovery actions.
+
+Never expose stack traces, secrets, tokens, or internal infrastructure details to visitors.
+
+# 36. DOCUMENTATION — VERY IMPORTANT
+
+Create a genuinely comprehensive README.md.
+
+Do not write a short generic README.
+
+It should explain the actual application.
+
+Include:
+
+1. Project overview.
+2. Vision and objectives.
+3. Feature list.
+4. Screenshots section.
+5. Technology stack.
+6. Architecture.
+7. Folder structure.
+8. Installation.
+9. Windows and VS Code setup.
+10. Development commands.
+11. Production build.
+12. Local preview.
+13. Environment variables.
+14. Optional API integrations.
+15. Backend architecture.
+16. Authentication readiness.
+17. Local storage implementation.
+18. Asset management.
+19. 3D model optimization.
+20. Scientific data structure.
+21. Data source attribution.
+22. Asset licensing.
+23. Testing.
+24. Performance optimization.
+25. Security practices.
+26. Accessibility.
+27. Vercel deployment.
+28. Netlify deployment.
+29. GitHub publishing.
+30. Troubleshooting.
+31. Known limitations.
+32. Future development possibilities.
+33. License.
+
+Also document important architectural decisions.
+
+Explain how to add a new species.
+
+Explain how to add a new geological period.
+
+Explain how to add a new environment.
+
+Explain how to add a new 3D model.
+
+Explain how to connect a future backend.
+
+Explain how to enable authentication.
+
+Make the README useful to a developer who has never seen the project.
+
+Never document a feature as implemented if it is only planned.
+
+# 37. FINAL VISUAL AND TECHNICAL QUALITY CHECKLIST
+
+Before declaring completion, verify all of the following.
+
+VISUAL QUALITY:
+- The world looks coherent.
+- Environments are visually distinct.
+- 3D models are appropriate.
+- Lighting is controlled.
+- Materials are convincing.
+- Interface is polished.
+- Typography is consistent.
+- No unnecessary clutter.
+- No unfinished visual sections.
+
+SCIENTIFIC QUALITY:
+- Geological dates are credible.
+- Species information is structured.
+- Scientific references are real.
+- Uncertainty is communicated.
+- Speculative reconstructions are identified.
+- Geographic representations are appropriately qualified.
+
+FUNCTIONALITY:
+- Navigation works.
+- Timeline works.
+- Search works.
+- Filters work.
+- Species profiles work.
+- 3D viewer works.
+- Fossil activities work.
+- Museum sections work.
+- Settings work.
+- Local persistence works.
+- Fallbacks work.
+
+ENGINEERING:
+- Clean architecture.
+- Strict TypeScript.
+- No unnecessary dependencies.
+- No known critical runtime errors.
+- No broken imports.
+- No missing assets.
+- No avoidable memory leaks.
+- Proper cleanup.
+- No dead controls.
+
+SECURITY:
+- No exposed secrets.
+- No committed credentials.
+- Safe environment configuration.
+- Proper validation.
+- Secure external links.
+- Appropriate deployment headers.
+- Secure backend integration boundaries.
+
+PERFORMANCE:
+- Optimized models.
+- Compressed textures.
+- Lazy loading.
+- Controlled rendering.
+- Adaptive quality.
+- Responsive interactions.
+- Mobile optimization.
+
+DEPLOYMENT:
+- Local development works.
+- Production build works.
+- Vercel configuration works.
+- Netlify configuration works.
+- GitHub repository is clean.
+- README is complete.
+
+Do not declare the project complete until the available checks have actually been performed.
+
+# 38. AUTONOMOUS IMPLEMENTATION INSTRUCTIONS
+
+Unlike a phase-by-phase consultation, I want you to execute this project as one complete development assignment.
+
+Do not stop after presenting a proposal.
+
+Do not wait for my approval after each development stage.
+
+Do not repeatedly ask whether you should continue.
+
+Make reasonable professional decisions independently.
+
+Work through the complete implementation.
+
+However, there are two exceptions:
+
+**Exception 1: External credentials**
+
+If a genuinely necessary API, account, or paid service requires credentials that I have not supplied, do not invent them. Build the integration interface, implement a local working alternative, and clearly tell me what is needed to activate the external service.
+
+**Exception 2: Destructive or costly actions**
+
+Do not create paid accounts, purchase subscriptions, expose private information, or perform irreversible external actions without my explicit authorization.
+
+Continue developing everything that does not require those actions.
+
+If Google AI Studio has a practical execution or output limit, prioritize creating the complete runnable project over producing excessive explanations.
+
+Keep track of implementation progress internally.
+
+If you cannot complete an item, clearly identify it rather than pretending it exists.
+
+# 39. HOW TO APPROACH THE WORK
+
+Before implementing, carefully reason through:
+
+- The full application architecture.
+- The 3D world design.
+- The geological timeline.
+- The species data structure.
+- The scientific content system.
+- The asset pipeline.
+- The rendering strategy.
+- The local persistence architecture.
+- The future backend architecture.
+- The security model.
+- The testing strategy.
+- The deployment requirements.
+
+Then implement the actual application.
+
+Do not spend the entire task describing what you intend to build.
+
+I need the working product, not merely an impressive technical proposal.
+
+Create the project files, write the actual code, configure dependencies, implement the features, test the results, and correct the problems you discover.
+
+Use the available Google AI Studio capabilities to their fullest.
+
+If a task requires a file, create the file.
+
+If an asset is needed, investigate whether a suitable properly licensed asset is available or create an appropriate original asset.
+
+If a dependency is required, install and configure it correctly where the environment allows.
+
+If an operation cannot be performed in the available environment, explain exactly what remains necessary.
+
+# 40. FINAL INSTRUCTION
+
+Build PREHISTORIC WORLD EXPLORER as if it were going to be presented as a flagship project at an international creative technology and scientific visualization exhibition.
+
+I want an experience that makes people genuinely curious.
+
+I want visitors to discover prehistoric Earth through exploration rather than simply reading paragraphs.
+
+I want the environments to be beautiful, the creatures to look as realistic as possible, the science to be responsible, the interactions to be enjoyable, and the engineering to be exceptionally clean.
+
+I want the code to be understandable, maintainable, lightweight, secure, and extensible.
+
+I want the project to run locally in VS Code, work without optional API credentials, be ready for GitHub, and be deployable to Vercel or Netlify.
+
+I want backend, authentication, database, and storage integration to be possible without rebuilding the entire application.
+
+I want the application to have no unnecessary hardcoded configuration, no fake functionality, no avoidable errors, no dead buttons, and no careless security decisions.
+
+Take the time needed to plan, implement, inspect, test, optimize, and refine the entire experience.
+
+Make the best technical and creative decisions you can.
+
+Do not settle for the first working version.
+
+Build, review, test, improve, and test again.
+
+**THE FINAL OBJECTIVE: AN EXCEPTIONALLY REALISTIC, SCIENTIFICALLY INFORMED, IMMERSIVE, FULLY FUNCTIONAL, LIGHTWEIGHT, SECURE, AND PRODUCTION-READY PREHISTORIC WORLD EXPLORER.**
+
+Now begin building the complete application.

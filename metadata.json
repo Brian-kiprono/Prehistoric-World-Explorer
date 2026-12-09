@@ -1,0 +1,6 @@
+{
+  "name": "Prehistoric World Explorer",
+  "description": "An interactive 3D natural-history museum, paleontology laboratory, geological time machine, and prehistoric ecosystem explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
